@@ -1,0 +1,9 @@
+.vscode/
+/target/
+**/*rs.bk
+
+**/input.txt
+**/inputs/
+
+Thumbs.db
+Desktop.ini
