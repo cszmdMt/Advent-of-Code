@@ -23,7 +23,7 @@ fn main() {
     let mut legnagyobb_3_szam : Vec<i32> = Vec::new();
     let mut legnagyobb_1 : i32 = 0;
     let mut legnagyobb_2 : i32 = 0;
-    //let mut legnagyobb_3 : i32 = 0;
+    let mut legnagyobb_3 : i32 = 0;
 
     for (kulcs, &ertek) in &szamok_darab {
         if legnagyobb_1 < ertek {
@@ -39,6 +39,15 @@ fn main() {
     }
     legnagyobb_3_szam.push(legnagyobb_2);
 
-    
+    for (kulcs, &ertek) in &szamok_darab {
+        if (legnagyobb_3 < ertek) && (legnagyobb_3 != legnagyobb_2) && (legnagyobb_3 < legnagyobb_1) {
+            legnagyobb_3 = kulcs.trim().parse::<i32>().unwrap();
+        }
+    }
+    legnagyobb_3_szam.push(legnagyobb_3);
+
+    // 3. lépés: 3 leggyakoribb szám szorzata
+
+
 
 }
