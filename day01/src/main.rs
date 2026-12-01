@@ -47,6 +47,9 @@ fn main() {
     legnagyobb_3_szam.push(legnagyobb_3);
 
     // 3. lépés: 3 leggyakoribb szám szorzata
+    let szorzat : i32 = legnagyobb_1 * legnagyobb_2 * legnagyobb_3;
+
+    print!("A három leggyakoribb szám szorzata: {}", szorzat);   
 
 
 
