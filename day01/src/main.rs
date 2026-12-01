@@ -22,7 +22,7 @@ fn main() {
     // 2. lépés: legnagyobb 3 szám megkeresése
     let mut legnagyobb_3_szam : Vec<i32> = Vec::new();
     let mut legnagyobb_1 : i32 = 0;
-    //let mut legnagyobb_2 : i32 = 0;
+    let mut legnagyobb_2 : i32 = 0;
     //let mut legnagyobb_3 : i32 = 0;
 
     for (kulcs, &ertek) in &szamok_darab {
@@ -30,8 +30,15 @@ fn main() {
             legnagyobb_1 = kulcs.trim().parse::<i32>().unwrap();
         }
     }
-
     legnagyobb_3_szam.push(legnagyobb_1);
 
+    for (kulcs, &ertek) in &szamok_darab {
+        if (legnagyobb_2 < ertek) && (legnagyobb_1 != legnagyobb_2) && (legnagyobb_2 < legnagyobb_1) {
+            legnagyobb_2 = kulcs.trim().parse::<i32>().unwrap();
+        }
+    }
+    legnagyobb_3_szam.push(legnagyobb_2);
+
+    
 
 }
